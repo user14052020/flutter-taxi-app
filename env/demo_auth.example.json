@@ -1,0 +1,10 @@
+{
+  "DEMO_AUTH_ENABLED": "true",
+  "DEMO_ADMIN_EMAIL": "admin@demo.local",
+  "DEMO_ADMIN_PASSWORD": "admin_demo_123",
+  "DEMO_DRIVER_EMAIL": "driver@demo.local",
+  "DEMO_DRIVER_PASSWORD": "driver_demo_123",
+  "DEMO_CLIENT_EMAIL": "client@demo.local",
+  "DEMO_CLIENT_PASSWORD": "client_demo_123",
+  "DEMO_MAPBOX_PUBLIC_TOKEN": "YOUR_MAPBOX_PUBLIC_TOKEN"
+}

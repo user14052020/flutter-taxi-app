@@ -1,0 +1,4 @@
+NSLocationWhenInUseUsageDescription = "This app requires location access to provide pickup and drop-off services";
+NSMicrophoneUsageDescription = "This app needs microphone access to enable voice communication with your driver";
+PermissionGroupNotification = "This app needs notification access to keep you updated on ride status and driver arrival";
+NSContactsUsageDescription = "This app needs access to your contacts to help you share rides with friends";

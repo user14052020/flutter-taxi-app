@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /user/{document} {
+      allow create: if true;
+      allow read: if request.auth != null;
+      allow write: if true;
+      allow delete: if false;
+    }
+
+    match /driver/{document} {
+      allow create: if true;
+      allow read: if request.auth != null;
+      allow write: if true;
+      allow delete: if false;
+    }
+
+    match /trip/{document} {
+      allow create: if true;
+      allow read: if request.auth != null;
+      allow write: if true;
+      allow delete: if false;
+    }
+
+    match /admin/{document} {
+      allow create: if true;
+      allow read: if request.auth != null;
+      allow write: if true;
+      allow delete: if false;
+    }
+
+    match /pricing/{document} {
+      allow create: if true;
+      allow read: if true;
+      allow write: if true;
+      allow delete: if true;
+    }
+  }
+}

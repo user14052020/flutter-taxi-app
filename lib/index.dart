@@ -1,0 +1,142 @@
+// Export pages
+export '/client/trip/home_page/home_page_widget.dart' show HomePageWidget;
+export '/client/welcome/splash_screen/splash_screen_widget.dart'
+    show SplashScreenWidget;
+export '/client/welcome/get_started/get_started_widget.dart'
+    show GetStartedWidget;
+export '/client/welcome/onboarding/onboarding_widget.dart'
+    show OnboardingWidget;
+export '/client/welcome/create_account/create_account_widget.dart'
+    show CreateAccountWidget;
+export '/client/welcome/login/login_widget.dart' show LoginWidget;
+export '/client/welcome/new_password/new_password_widget.dart'
+    show NewPasswordWidget;
+export '/client/welcome/verify_code/verify_code_widget.dart'
+    show VerifyCodeWidget;
+export '/client/welcome/complete_profile/complete_profile_widget.dart'
+    show CompleteProfileWidget;
+export '/client/welcome/enable_location/enable_location_widget.dart'
+    show EnableLocationWidget;
+export '/client/trip/pick_up/pick_up_widget.dart' show PickUpWidget;
+export '/client/trip/search_driver/search_driver_widget.dart'
+    show SearchDriverWidget;
+export '/client/choose_driver/choose_driver_widget.dart'
+    show ChooseDriverWidget;
+export '/client/trip/wait_your_driver/wait_your_driver_widget.dart'
+    show WaitYourDriverWidget;
+export '/client/trip/cancel_taxi_booking/cancel_taxi_booking_widget.dart'
+    show CancelTaxiBookingWidget;
+export '/client/trip/in_way/in_way_widget.dart' show InWayWidget;
+export '/client/emergency_contact/emergency_contact_widget.dart'
+    show EmergencyContactWidget;
+export '/client/trip/chat_page/chat_page_widget.dart' show ChatPageWidget;
+export '/client/trip/arrived_at_destination/arrived_at_destination_widget.dart'
+    show ArrivedAtDestinationWidget;
+export '/client/trip/rate_driver/rate_driver_widget.dart' show RateDriverWidget;
+export '/client/user_my_account/user_my_account_widget.dart'
+    show UserMyAccountWidget;
+export '/client/user_profile/help_center/help_center_widget.dart'
+    show HelpCenterWidget;
+export '/client/user_profile/manage_account/manage_account_widget.dart'
+    show ManageAccountWidget;
+export '/client/welcome/password_manager/password_manager_widget.dart'
+    show PasswordManagerWidget;
+export '/client/user_profile/payment_methods_page/payment_methods_page_widget.dart'
+    show PaymentMethodsPageWidget;
+export '/client/user_profile/privacy_policy/privacy_policy_widget.dart'
+    show PrivacyPolicyWidget;
+export '/client/user_profile/manage_address/manage_address_widget.dart'
+    show ManageAddressWidget;
+export '/client/user_profile/add_address/add_address_widget.dart'
+    show AddAddressWidget;
+export '/client/user_profile/user_wallet/user_wallet_widget.dart'
+    show UserWalletWidget;
+export '/client/user_profile/user_add_money/user_add_money_widget.dart'
+    show UserAddMoneyWidget;
+export '/client/user_profile/editing_emergency_contact/editing_emergency_contact_widget.dart'
+    show EditingEmergencyContactWidget;
+export '/client/user_profile/user_notifications_page/user_notifications_page_widget.dart'
+    show UserNotificationsPageWidget;
+export '/client/user_profile/user_bookings/user_bookings_widget.dart'
+    show UserBookingsWidget;
+export '/driver/welcom_driver/splash_screen_driver/splash_screen_driver_widget.dart'
+    show SplashScreenDriverWidget;
+export '/driver/welcom_driver/onboarding_driver/onboarding_driver_widget.dart'
+    show OnboardingDriverWidget;
+export '/driver/welcom_driver/get_started_driver/get_started_driver_widget.dart'
+    show GetStartedDriverWidget;
+export '/driver/welcom_driver/login_driver/login_driver_widget.dart'
+    show LoginDriverWidget;
+export '/driver/welcom_driver/new_password_driver/new_password_driver_widget.dart'
+    show NewPasswordDriverWidget;
+export '/driver/welcom_driver/verify_code_driver/verify_code_driver_widget.dart'
+    show VerifyCodeDriverWidget;
+export '/driver/welcom_driver/create_account_driver/create_account_driver_widget.dart'
+    show CreateAccountDriverWidget;
+export '/driver/welcom_driver/complete_profile_driver/complete_profile_driver_widget.dart'
+    show CompleteProfileDriverWidget;
+export '/driver/welcom_driver/requirements_driver/requirements_driver_widget.dart'
+    show RequirementsDriverWidget;
+export '/driver/welcom_driver/profile_picture_driver/profile_picture_driver_widget.dart'
+    show ProfilePictureDriverWidget;
+export '/driver/welcom_driver/bank_account_details_driver/bank_account_details_driver_widget.dart'
+    show BankAccountDetailsDriverWidget;
+export '/driver/welcom_driver/license_driver/license_driver_widget.dart'
+    show LicenseDriverWidget;
+export '/driver/welcom_driver/government_i_d_driver/government_i_d_driver_widget.dart'
+    show GovernmentIDDriverWidget;
+export '/driver/welcom_driver/enable_location_driver/enable_location_driver_widget.dart'
+    show EnableLocationDriverWidget;
+export '/driver/trip_driver/home_page_driver/home_page_driver_widget.dart'
+    show HomePageDriverWidget;
+export '/driver/trip_driver/search_client_driver/search_client_driver_widget.dart'
+    show SearchClientDriverWidget;
+export '/driver/trip_driver/ride_request_driver/ride_request_driver_widget.dart'
+    show RideRequestDriverWidget;
+export '/driver/trip_driver/client_location_driver/client_location_driver_widget.dart'
+    show ClientLocationDriverWidget;
+export '/driver/trip_driver/client_destination_driver/client_destination_driver_widget.dart'
+    show ClientDestinationDriverWidget;
+export '/driver/trip_driver/collect_cash_driver/collect_cash_driver_widget.dart'
+    show CollectCashDriverWidget;
+export '/driver/trip_driver/rate_client_driver/rate_client_driver_widget.dart'
+    show RateClientDriverWidget;
+export '/driver/driver_profile/my_account_driver/my_account_driver_widget.dart'
+    show MyAccountDriverWidget;
+export '/driver/driver_profile/manage_account_driver/manage_account_driver_widget.dart'
+    show ManageAccountDriverWidget;
+export '/driver/driver_profile/wallet_driver/wallet_driver_widget.dart'
+    show WalletDriverWidget;
+export '/driver/driver_profile/bookings_driver/bookings_driver_widget.dart'
+    show BookingsDriverWidget;
+export '/driver/driver_profile/car_documents/car_documents_widget.dart'
+    show CarDocumentsWidget;
+export '/driver/driver_profile/car_p_u_c/car_p_u_c_widget.dart'
+    show CarPUCWidget;
+export '/driver/driver_profile/car_information/car_information_widget.dart'
+    show CarInformationWidget;
+export '/driver/driver_profile/car_images/car_images_widget.dart'
+    show CarImagesWidget;
+export '/driver/driver_profile/your_car/your_car_widget.dart'
+    show YourCarWidget;
+export '/admin/login_admin/login_admin_widget.dart' show LoginAdminWidget;
+export '/admin/home_page_admin/home_page_admin_widget.dart'
+    show HomePageAdminWidget;
+export '/admin/orders_page_admin/orders_page_admin_widget.dart'
+    show OrdersPageAdminWidget;
+export '/admin/rides_page_admin/rides_page_admin_widget.dart'
+    show RidesPageAdminWidget;
+export '/admin/page_clients_admin/page_clients_admin_widget.dart'
+    show PageClientsAdminWidget;
+export '/admin/page_drivers_admin/page_drivers_admin_widget.dart'
+    show PageDriversAdminWidget;
+export '/admin/live_map_page_admin/live_map_page_admin_widget.dart'
+    show LiveMapPageAdminWidget;
+export '/admin/page_car_classess_admin/page_car_classess_admin_widget.dart'
+    show PageCarClassessAdminWidget;
+export '/admin/moderators_page_admin/moderators_page_admin_widget.dart'
+    show ModeratorsPageAdminWidget;
+export '/admin/settings_page_admin/settings_page_admin_widget.dart'
+    show SettingsPageAdminWidget;
+export '/phone_verification/phone_verification_widget.dart'
+    show PhoneVerificationWidget;
